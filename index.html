@@ -43,8 +43,8 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .pill{display:inline-flex;gap:8px;align-items:center;border:3px solid var(--ink);background:#fff;border-radius:999px;padding:6px 16px;font-weight:700;font-size:13px;box-shadow:3px 3px 0 var(--ink)}
 .dot{width:10px;height:10px;border-radius:50%;background:var(--mint);animation:pulse 1.6s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(43,182,115,.7)}100%{box-shadow:0 0 0 10px rgba(43,182,115,0)}}
-h1{font-family:var(--serif);font-weight:400;font-size:clamp(42px,6.2vw,82px);line-height:1.02;margin:22px 0;letter-spacing:.005em;color:var(--yellow);-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:5px 5px 0 var(--ink)}
-h1 em{font-style:normal;color:var(--red);position:relative;white-space:nowrap;-webkit-text-stroke:3px var(--ink)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(42px,5.4vw,76px);line-height:1.02;margin:22px 0;letter-spacing:.005em;color:var(--yellow);-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:5px 5px 0 var(--ink)}
+h1 em{font-style:normal;color:var(--red);position:relative;white-space:normal;-webkit-text-stroke:3px var(--ink)}
 h1 em svg{position:absolute;left:0;bottom:-12px;width:100%;height:16px;z-index:-1}
 h1 em svg path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw .9s .95s cubic-bezier(.6,0,.2,1) forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
@@ -84,10 +84,10 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4.3vw,52px);lin
 .ch{background:#fff;border:3px solid var(--ink);border-radius:24px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;transition:.18s}
 .ch{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));will-change:transform}
 .ch:hover{translate:-3px -3px;box-shadow:9px 9px 0 var(--ink)}
-.chart{height:230px;position:relative;border-bottom:3px solid var(--ink);overflow:hidden;background:var(--c)}
+.chart img{object-position:50% 30%}.chart{height:230px;position:relative;border-bottom:3px solid var(--ink);overflow:hidden;background:var(--c)}
 .chart img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.ch:hover .chart img{transform:scale(1.07)}
 .chb{padding:20px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
-.ch h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.1}
+.follow{display:inline-block;margin-top:4px;background:var(--yellow);border:2.5px solid var(--ink);border-radius:12px;padding:7px 14px;font-weight:700;font-size:13px;text-decoration:none;color:var(--ink);box-shadow:3px 3px 0 var(--ink);text-transform:uppercase;letter-spacing:.02em;transition:.15s}.follow:hover{translate:-2px -2px;box-shadow:5px 5px 0 var(--ink)}.chb .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:6px}.ch h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.1}
 .ch p{font-size:14.5px;color:#4a4436}.ch ul{list-style:none;font-size:14px;display:grid;gap:4px}.ch li:before{content:"→ ";color:var(--red);font-weight:800}
 .meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:12px;border-top:2px dashed #cfc7b0}
 .meta span{border:2px solid var(--ink);border-radius:999px;padding:2px 11px;font:700 12px var(--mono);background:var(--paper)}
@@ -329,19 +329,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,.
     <article class="ch rv" style="--c:#cfe9b0"><div class="chart"><span class="tag green">EXPLAINERS</span><img src="img/wl.jpg" alt=""></div>
       <div class="chb"><h3>Wonder Loop</h3><p>Toy-diorama garden Shorts. One strange fact per video, a hook in the first second and a loop at the end.</p>
       <ul><li>3D toon look with warm light</li><li>Retention rules checked before render</li><li>Daily on YouTube and Instagram</li></ul>
-      <div class="meta"><span>139 scheduled</span><span>YT + IG</span><span>9:16</span></div></div></article>
+      <div class="meta"><span>139 scheduled</span><span>YT + IG</span><span>9:16</span></div><div class="links"><a class="follow" href="https://www.instagram.com/wonderloopexplains/" target="_blank" rel="noopener">Follow @wonderloopexplains</a></div></div></article>
     <article class="ch rv" style="--c:#222"><div class="chart"><span class="tag red">VOTE-DRIVEN MYSTERY</span><img src="img/c2c.jpg" alt=""></div>
       <div class="chb"><h3>The 13th Floor</h3><p>A twenty-night mystery in one building. Every episode ends on an A or B choice and the next opens on your pick.</p>
       <ul><li>Night shift, elevators, a door that should not exist</li><li>"You chose" recap card</li><li>Poll comment on every post</li></ul>
-      <div class="meta"><span>20 nights</span><span>YT + IG</span><span>A or B</span></div></div></article>
+      <div class="meta"><span>20 nights</span><span>YT + IG</span><span>A or B</span></div><div class="links"><a class="follow" href="https://www.instagram.com/13thfloorseries/" target="_blank" rel="noopener">Follow @13thfloorseries</a></div></div></article>
     <article class="ch rv" style="--c:#7b1f2e"><div class="chart"><span class="tag blue">SPORTS ANIME</span><img src="img/c3b.jpg" alt=""></div>
       <div class="chb"><h3>Overtime Arc</h3><p>Four anime series in four sports. Short, punchy stories with a cliffhanger vote and a rival waiting next episode.</p>
       <ul><li>Slow Ball (baseball) · Bench Zero (basketball)</li><li>Wrong Foot (soccer) · Round Zero (boxing)</li><li>Two episodes a day, random times</li></ul>
-      <div class="meta"><span>39 scheduled</span><span>YT + IG</span><span>4 series</span></div></div></article>
+      <div class="meta"><span>39 scheduled</span><span>YT + IG</span><span>4 series</span></div><div class="links"><a class="follow" href="https://www.instagram.com/overtimearc/" target="_blank" rel="noopener">Follow @overtimearc</a></div></div></article>
     <article class="ch rv" style="--c:#1b3a5c"><div class="chart"><span class="tag red">ROBLOX-STYLE STORY</span><img src="img/zr.jpg" alt=""></div>
       <div class="chb"><h3>ZERO RANK</h3><p>A block-avatar arena story told in parts. A hero with a rank nobody can read, a villain who erases ranks, and a FIGHT or FOLLOW vote at the end.</p>
       <ul><li>Parts 1 and 2 scheduled, part 3 in the works</li><li>Posts to the Overtime Arc channels</li><li>Every part opens already mid-fall</li></ul>
-      <div class="meta"><span>YT + IG</span><span>9:16</span><span>30-40 s</span></div></div></article>
+      <div class="meta"><span>YT + IG</span><span>9:16</span><span>30-40 s</span></div><div class="links"><a class="follow" href="https://www.instagram.com/overtimearc/" target="_blank" rel="noopener">Follow @overtimearc</a></div></div></article>
     <article class="ch rv" style="--c:#6b4a2b"><div class="chart"><span class="tag blue">HISTORY WHAT-IF</span><img src="img/wywt.jpg" alt=""></div>
       <div class="chb"><h3>Who You Were Then</h3><p>One real historical moment per Short, told in numbers, ending on a choice: would you take the last seat or give it away?</p>
       <ul><li>Pompeii, the Titanic, the pyramids</li><li>Facts checked before every script</li><li>Tension spike inside the first ten seconds</li></ul>
@@ -349,7 +349,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,.
     <article class="ch rv" style="--c:#2f6f6a"><div class="chart"><span class="tag green">DESIGN FACTS</span><img src="img/op.jpg" alt=""></div>
       <div class="chb"><h3>On Purpose</h3><p>Why everyday things are shaped the way they are: manhole covers, bottle dents, pen caps. Flat characters in lit 3D worlds, built in code.</p>
       <ul><li>One object, one verifiable reason</li><li>Ends on a vote or a send-this line</li><li>On Instagram as @whymanholesareround</li></ul>
-      <div class="meta"><span>YT + IG</span><span>9:16</span><span>30-40 s</span></div></div></article>
+      <div class="meta"><span>YT + IG</span><span>9:16</span><span>30-40 s</span></div><div class="links"><a class="follow" href="https://www.instagram.com/whymanholesareround/" target="_blank" rel="noopener">Follow @whymanholesareround</a></div></div></article>
   </div>
 </div></section>
 
